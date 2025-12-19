@@ -1,0 +1,581 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "El Messiri", sans-serif;
+}
+nav.navbar .navbar-nav li a.nav-link{
+    font-size: 16px;
+    color: #fff;
+    line-height: 60px;
+    padding-right: 24px;
+    padding-left: 24px;
+    transition: all 0.5s ease;
+}
+
+nav.navbar .navbar-nav li a.nav-link:hover,
+nav.navbar .navbar-nav li a.nav-link.active
+{
+    color: #0575e6;
+    background-color: #fff;
+
+}
+
+nav.navbar.noTransparent{
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+nav.navbar.noTransparent .navbar-nav li a.nav-link{
+    color:#0575e6;
+
+}
+
+nav.navbar.noTransparent .navbar-nav li a.nav-link:hover,
+nav.navbar.noTransparent .navbar-nav li a.nav-link.active{
+    color: #fff;
+    background-color: #0575e6;
+}
+
+header.header{
+    background-image: url(../imges/bg-1.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+}
+
+header.header .ovrlay{
+    background-color: rgb(5, 117, 230 , 0.9);
+    color: #fff;
+    padding: 40px 60px;
+    transform: translateY(20%)
+}
+header.header .personel img{
+    border: 5px solid #73ade7;
+    margin-bottom: 20px;
+    border-radius: 50%;
+}
+header.header .ovrlay h1{
+    font-size: 36px;
+    line-height: 50px;
+    margin-bottom: 20px;
+    color: #f9f9f9;
+}
+header.header .ovrlay h1 span{
+    font-size: 24px;
+}
+header.header .ovrlay ul{
+    margin-bottom: 40px;
+}
+header.header .ovrlay ul li a{
+    font-size: 24px;
+    color: #021b79;
+}
+header.header .ovrlay h2{
+    font-size: 15px;
+    line-height: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+header.header .ovrlay p{
+    font-size: 15px;
+    line-height: 30px;
+    color: #89c4ff;
+    margin-bottom: 40px;
+}
+header.header .ovrlay a.cv{
+    font-size: 18px;
+    line-height: 32px;
+    color:#fff;
+    text-decoration: none;
+    margin-bottom: 40px;
+}
+
+section.licence{
+    padding: 200px 0 80px;
+    background-color: #f6f6f6;
+}
+
+section.licence .licence-title {
+    padding-bottom: 30px;
+    position: relative;
+
+}
+
+section.licence .licence-title  h2{
+    font-size: 30px;
+    line-height: 50px;
+    color: #196dd1;
+    display: flex;
+    flex-direction: column; /* لجعل العناصر تحت بعضها */
+    align-items: center;    /* لتوسيط العناصر أفقياً */
+}
+section.licence .licence-title h2::after{
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #196dd1;
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+section.licence .licence-title h2 i{
+    display: block;
+}
+
+section.licence ul.timeline {
+    padding-right: 0;
+    padding-top: 45px;
+    list-style: none;
+    position: relative;
+}
+
+section.licence ul.timeline::before{
+    content: "";
+    width: 2px;
+    height: 75%;
+    position: absolute;
+    top: 0;
+    right: 50%;
+    background-color: #196dd1;
+    transform: translateX(50%);
+}
+
+section.licence ul.timeline li .timebox{
+    background-color: #fff;
+    border: 2px solid #f4f4f5;
+    padding: 20px 25px;
+    width: 48%;
+    position: relative;
+}
+
+section.licence ul.timeline li .timebox h4{
+    font-size: 18px;
+    line-height: 30px;
+    color: #555;
+}
+section.licence ul.timeline li .timebox h4 span{
+    color: #fff;
+    background-color: #0575e6;
+    padding: 0 5px;
+    margin-left: 25px;
+}
+section.licence ul.timeline li .timebox p{
+    font-size: 15px;
+    line-height: 22px;
+    color: #b1b1b1;
+}
+section.licence ul.timeline li .timebox::after{
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    position: absolute;
+    border-left:2px solid #f4faf5 ;
+    border-bottom: 2px solid #f4f4f5;
+    top: 5%;
+    left: -10px;
+    transform: rotate(45deg);
+}
+
+section.licence ul.timeline li{
+    position: relative;
+    margin-bottom: -50px;
+}
+section.licence ul.timeline li::before{
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius:50% ;
+    background-color: #196dd1;
+    position: absolute;
+    top: 10%;
+    right: 50%;
+    transform: translateX(50%);
+}
+section.licence ul.timeline li:nth-child(even){
+    direction: ltr;
+    text-align: left;
+}
+section.licence ul.timeline li:nth-child(even) .timebox::after{
+    border: 0;
+    left: auto;
+    right: -10px;
+    border-right: 2px solid #f4f4f5;
+    border-top: 2px solid #f4f4f5;
+}
+
+section.licence ul.timeline li:nth-child(even) .timebox h4 span{
+    float: left;
+    margin-left: 0;
+    margin-right: 25px;
+}
+section.statistics {
+    background-image: url(../imges/bg-2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+section.statistics .overlay{
+    background-color: rgb(5, 117 , 230 ,0.7);
+    padding: 150px 0;
+
+
+}
+section.statistics .overlay .stat p{
+    font-size: 24px;
+    line-height: 30px;
+    color: #fff;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+section.statistics .overlay .stat .circle  canvas{
+    background-color: #eef6ff;
+    padding: 10px;
+    border-radius: 50%;
+}
+section.statistics .overlay .stat .circle{
+    position: relative;
+}
+section.statistics .overlay .stat .circle span{
+    position: absolute;
+    color: #0575e6 ;
+    font-size: 24px;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%,-50%);
+}
+section.gallary{
+    padding: 75px 0 90px;
+}
+section.gallary .gallary-title{
+    margin-bottom: 35px;
+}
+section.gallary .gallary-title h2{
+    font-size: 30px;
+    line-height: 50px;
+    color: #0575e6;
+}
+section.gallary .gallary-work label{
+    font-size: 18px;
+    line-height: 35px;
+    color: #8f8f8f; 
+    padding: 10px 30px;
+    background-color: #fff;
+    border:2px solid #e4eeee;
+    border-radius: 2px;
+    /*تغير شكل الموس الى يد عند التمرير */
+    cursor: pointer;
+    margin: 0px 7px 20px;
+    transition: all 0.5s ease;
+}
+
+section.gallary .gallary-work label:hover{
+    color: #fff;
+    background-color: #0575e6;
+    border: 2px solid #0575e6;
+}
+section.gallary .gallary-work .items .item{
+    margin-bottom: 25px;
+    transition: all 0.5s ease;
+}
+section.gallary .gallary-work .items .item img {
+    width: 100%;       /* تجعل الصورة تأخذ كامل عرض العمود */
+    height: auto;      /* تحافظ على أبعاد الصورة */
+    display: block;    /* تمنع وجود فراغات سفلية غريبة */
+    border-radius: 5px; /* (اختياري) لإضافة جمالية للزوايا */
+}
+/*هذا القسم خاص  بازرار الاعمال اي عند الضغط على عنصر يحدد بلخصائص التالية وهنا استخدمنا خاصية الاخوة [~]*/
+section.gallary .gallary-work input.item-tepy-1:checked~label.label-type-1,
+section.gallary .gallary-work input.item-tepy-2:checked~label.label-type-2,
+section.gallary .gallary-work input.item-tepy-3:checked~label.label-type-3,
+section.gallary .gallary-work input.item-tepy-all:checked~label.label-type-all
+{
+    color: #fff;
+    background-color: #0575e6;
+    border:2px solid #0575e6;
+
+}
+/*هذا القسم خاص عند الضغط على زر يحدد الصور المطلوبة */
+section.gallary .gallary-work input.item-tepy-1:checked~.items .item-tepy-1,
+section.gallary .gallary-work input.item-tepy-2:checked~.items .item-tepy-2,
+section.gallary .gallary-work input.item-tepy-3:checked~.items .item-tepy-3
+{
+    transform: scale(1.08);
+    opacity: 1;
+}
+/*هذا القسم خاص عند الضغط على محدد تكبر الصور المحددة وتصغر الاخرة باستخدام الخاصية [:not}*/
+section.gallary .gallary-work input.item-tepy-1:checked~.items .item:not(.item-tepy-1),
+section.gallary .gallary-work input.item-tepy-2:checked~.items .item:not(.item-tepy-2),
+section.gallary .gallary-work input.item-tepy-3:checked~.items .item:not(.item-tepy-3){
+    transform: scale(0.8);
+    opacity: 0.5;
+}
+
+section.contats{
+    background-image: url(../imges/bg-2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+section.contats .overlay{
+    background-color: rgb(0, 0, 0,0.6);
+    padding-top: 70px;
+
+}
+section.contats .overlay .testiom .testimonals-title h3{
+    font-size: 30px;
+    line-height: 30px;
+    color: #fff;
+    margin-bottom: 40px;
+}
+section.contats .overlay .testiom .slider{
+    width: 65%;
+    margin: 0 auto 80px;
+
+}
+
+section.contats .overlay .testiom .slider .carousel-item{
+    min-height: 350px;
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption{
+    background-color:   #fff ;
+    width: 100%;
+    padding: 80px 70px 35px;
+    right: 0;
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption img{
+    position: absolute;
+    top: 0;
+    transform: translate(50% ,-50%);
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption h4{
+    font: 18px;
+    color: #555;
+    margin-bottom: 15px;
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption h4 span{
+    font-size: 25px;
+    color: #9c9c9c;
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption p{
+    font-size: 15px;
+    line-height: 22px;
+    color: #b1b1b1;
+    margin-bottom: 25px;
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption ul li a{
+    font-size:24px ;
+    color:#b2d8fe ;
+    transition: all .5s ease;
+}
+section.contats .overlay .testiom .slider .carousel-item .carousel-caption ul li a:hover{
+    color: #0575e6;
+}
+section.contats .overlay .testiom .slider .carousel .carousel-indicators{
+    bottom: -5px;
+}
+section.contats .overlay .testiom .slider .carousel .carousel-indicators button{
+    width: 15px;
+    height: 15px;
+    border: 1px solid #0575e6;
+    background-color: #fff;
+}
+section.contats .overlay .testiom .slider .carousel .carousel-indicators button.active{
+    background-color: #0575e6;
+}
+
+/* تنسيق عام لأزرار التحكم */
+section.contats .overlay .testiom  .slider .carousel .carousel-control-prev i,
+section.contats .overlay .testiom  .slider .carousel .carousel-control-next i
+{
+    padding: 9px 9px;
+    background-color: #0575e6;
+    border-radius: 50%;
+}
+
+
+
+/* إخراج زر التالي لليسار */
+section.contats .overlay .testiom  .slider .carousel .carousel-control-next  {
+    transform: translateX(-50%);
+    margin-top: 60px;
+}
+section.contats .overlay .testiom  .slider .carousel .carousel-control-prev{
+    transform: translateX(50%);
+    margin-top: 60px;
+    
+}
+section.contats .overlay .contact-info{
+    background-color: #fff;
+    padding: 50px;
+}
+section.contats .overlay .contact-info .contact-title{
+    font-size: 30px;
+    color: #0575e6;
+    line-height: 50px;
+    margin-bottom: 35px;
+}
+section.contats .overlay .contact-info .contact-form input,
+section.contats .overlay .contact-info .contact-form textarea{
+    border: 2px solid #f1f1f1;
+    border-radius: 3px;
+    font-size: 18px;
+    color: #c2c2c2;
+    line-height: 35px;
+    padding-right: 45px;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+/* تنسيق الحاوية لضمان تموضع الأيقونة */
+section.contats .overlay .contact-info .contact-form .col-sm-6 {
+    position: relative;
+}
+
+/* التنسيق العام للأيقونات داخل الحقول */
+section.contats .overlay .contact-info .contact-form .col-sm-6::before {
+    font-family: "Font Awesome 6 Free"; 
+    font-weight: 900; /* ضروري جداً لتظهر الأيقونة بدلاً من المربع */
+    position: absolute;
+    top: 10px;
+    right: 30px; /* المسافة من جهة اليمين لأن الموقع RTL */
+    font-size: 18px;
+    color: #0575e6; /* لون الأيقونة الأزرق المستخدم في موقعك */
+    line-height: 25px;
+}
+
+/* أيقونة حقل الاسم (المستخدم) */
+section.contats .overlay .contact-info .contact-form .col-sm-6:first-child::before {
+    content: '\f007';
+}
+
+/* أيقونة حقل البريد الإلكتروني (المظروف) */
+section.contats .overlay .contact-info .contact-form .col-sm-6:nth-child(2)::before {
+    content: '\f0e0';
+}
+
+section.contats .overlay .contact-info form.contact-form button{
+    font-size: 24px;
+    color: #0575e6;
+    line-height: 25px;
+    background-color: #fff;
+    border: 3px solid #0575e6;
+    padding: 15px 70px;
+    border-radius: 3px;
+    max-width: 200px;
+    margin-right:14px ;
+    transition: all 0.5s ease;
+}
+section.contats .overlay .contact-info form.contact-form button:hover{
+    color: #fff;
+    background-color: #0575e6;
+
+    
+}
+section.contats .overlay .contact-info ul.contact-us {
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 30px;
+    color: #0575e6;
+}
+section.contats .overlay .contact-info ul.social li{
+    margin-right: 10px;
+
+}
+section.contats .overlay .contact-info ul.social li a{
+    background-color: #9bc8f5;
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    display: block;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+section.contats .overlay .contact-info ul.social li a:hover{
+    background-color: #021b79;
+    
+}
+section.contats .overlay .copyright p{
+    font-size: 18px;
+    color: #ececec;
+    line-height: 77px;
+    margin: 0;
+    text-align: center;
+}
+
+label.error{
+    color: red;
+}
+
+/* تنسيقات الشاشات الصغيرة عند فتح القائمة */
+@media (max-width: 991px) {
+    /* تلوين خلفية القائمة باللون الرمادي عند فتحها */
+    .navbar-collapse {
+        background-color: #808080; /* اللون الرمادي */
+        margin-top: 10px;
+        border-radius: 8px;
+        padding: 10px;
+    
+    }
+    
+
+    /* تحويل لون النصوص داخل القائمة إلى الأبيض */
+    nav.navbar .navbar-nav li a.nav-link {
+        color: #555 !important;
+        text-align: center; /* اختيارياً لتوسيط النص */
+        line-height: 40px;  /* تقليل المسافات لتناسب الشاشات الصغيرة */
+    }
+
+    /* تحسين شكل الزر عند الضغط عليه */
+    .navbar-toggler {
+        border-color: rgba(255, 255, 255, 0.5);
+    }
+    
+    .navbar-toggler .fa-bars {
+        color: #fff; /* تأكد من بقاء الأيقونة بيضاء */
+    }
+    
+}
+
+/* حل مشكلة السلايدر في الشاشات الصغيرة */
+@media (max-width: 767px) {
+    /* 1. جعل عرض السلايدر يأخذ مساحة أكبر في الجوال */
+    section.contats .overlay .testiom .slider {
+        width: 95%; /* بدلاً من 65% */
+        margin-bottom: 40px;
+    }
+
+    /* 2. تقليل الحشوة الداخلية (Padding) للمحتوى */
+    section.contats .overlay .testiom .slider .carousel-item .carousel-caption {
+        padding: 60px 20px 20px; /* تقليل الفراغات الجانبية */
+    }
+
+    /* 3. تصغير حجم الصورة قليلاً لتناسب الشاشة */
+    section.contats .overlay .testiom .slider .carousel-item .carousel-caption img {
+        width: 80px;  /* تحكم في حجم الصورة */
+        height: 80px;
+        /* التأكد من التوسط الصحيح */
+        right: 50%;
+        transform: translate(50%, -50%);
+    }
+
+    /* 4. معالجة تداخل أزرار التنقل (Prev/Next) */
+    section.contats .overlay .testiom .slider .carousel .carousel-control-prev,
+    section.contats .overlay .testiom .slider .carousel .carousel-control-next {
+        display: none; /* يفضل إخفاؤهم في الجوال والاعتماد على السحب باللمس أو المؤشرات السفلية */
+    }
+}
+/* تغيير لون الأيقونة عند نزول الصفحة (عندما يصبح الشريط أبيض) */
+nav.navbar.noTransparent .navbar-toggler i {
+    color: #0575e6; /* اللون الأزرق المستخدم في موقعك */
+}
+
+/* لضمان بقاء الأيقونة بيضاء في القسم العلوي الشفاف */
+nav.navbar .navbar-toggler i {
+    color: #fff;
+}
