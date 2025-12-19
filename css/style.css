@@ -250,6 +250,7 @@ section.statistics .overlay .stat .circle span{
 }
 section.gallary{
     padding: 75px 0 90px;
+    overflow-x: hidden;
 }
 section.gallary .gallary-title{
     margin-bottom: 35px;
@@ -512,64 +513,74 @@ label.error{
     color: red;
 }
 
-/* تنسيقات الشاشات الصغيرة عند فتح القائمة */
+/* --- قسم الشاشات الصغيرة والمتوسطة (الهواتف والتابلت معاً) --- */
 @media (max-width: 991px) {
-    /* تلوين خلفية القائمة باللون الرمادي عند فتحها */
+    
+    /* 1. تنسيق القائمة (Navbar) */
     .navbar-collapse {
-        background-color: #808080; /* اللون الرمادي */
+        background-color: #808080; /* اللون الرمادي عند الفتح */
         margin-top: 10px;
         border-radius: 8px;
         padding: 10px;
-    
     }
-    
 
-    /* تحويل لون النصوص داخل القائمة إلى الأبيض */
     nav.navbar .navbar-nav li a.nav-link {
         color: #555 !important;
-        text-align: center; /* اختيارياً لتوسيط النص */
-        line-height: 40px;  /* تقليل المسافات لتناسب الشاشات الصغيرة */
+        text-align: center;
+        line-height: 40px;
     }
 
-    /* تحسين شكل الزر عند الضغط عليه */
     .navbar-toggler {
         border-color: rgba(255, 255, 255, 0.5);
     }
     
     .navbar-toggler .fa-bars {
-        color: #fff; /* تأكد من بقاء الأيقونة بيضاء */
+        color: #fff;
     }
-    
-}
 
-/* حل مشكلة السلايدر في الشاشات الصغيرة */
-@media (max-width: 767px) {
-    /* 1. جعل عرض السلايدر يأخذ مساحة أكبر في الجوال */
+    /* 2. تنسيق الهيدر وصورة الملف الشخصي */
+    header.header .ovrlay {
+        padding: 20px 20px;
+        transform: translateY(10%); /* تقليل الإزاحة لتناسب الشاشات الصغيرة */
+    }
+
+    header.header .personel img {
+        width: 140px;  /* حجم موحد للصورة للتابلت والجوال */
+        height: 140px;
+        border-width: 3px;
+    }
+
+    /* 3. تنسيق السلايدر (آراء العملاء) */
     section.contats .overlay .testiom .slider {
-        width: 95%; /* بدلاً من 65% */
+        width: 95%; /* أخذ مساحة أكبر في الشاشات الصغيرة */
         margin-bottom: 40px;
     }
 
-    /* 2. تقليل الحشوة الداخلية (Padding) للمحتوى */
     section.contats .overlay .testiom .slider .carousel-item .carousel-caption {
-        padding: 60px 20px 20px; /* تقليل الفراغات الجانبية */
+        padding: 60px 20px 20px;
     }
 
-    /* 3. تصغير حجم الصورة قليلاً لتناسب الشاشة */
     section.contats .overlay .testiom .slider .carousel-item .carousel-caption img {
-        width: 80px;  /* تحكم في حجم الصورة */
+        width: 80px;
         height: 80px;
-        /* التأكد من التوسط الصحيح */
         right: 50%;
         transform: translate(50%, -50%);
     }
 
-    /* 4. معالجة تداخل أزرار التنقل (Prev/Next) */
+    /* إخفاء أزرار التنقل الجانبية في الجوال والاعتماد على السحب أو النقاط السفلية */
     section.contats .overlay .testiom .slider .carousel .carousel-control-prev,
     section.contats .overlay .testiom .slider .carousel .carousel-control-next {
-        display: none; /* يفضل إخفاؤهم في الجوال والاعتماد على السحب باللمس أو المؤشرات السفلية */
+        display: none;
+    }
+    section.gallary .gallary-work input.item-tepy-1:checked~.items .item-tepy-1,
+    section.gallary .gallary-work input.item-tepy-2:checked~.items .item-tepy-2,
+    section.gallary .gallary-work input.item-tepy-3:checked~.items .item-tepy-3 {
+        transform: scale(1.02); /* تكبير بسيط جداً يناسب الشاشة الصغيرة */
     }
 }
+
+
+
 /* تغيير لون الأيقونة عند نزول الصفحة (عندما يصبح الشريط أبيض) */
 nav.navbar.noTransparent .navbar-toggler i {
     color: #0575e6; /* اللون الأزرق المستخدم في موقعك */
